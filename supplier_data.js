@@ -25,7 +25,7 @@ const gnfs_well = makeSupplierData(
   ]
 );
 
-const noori = makeSupplierData(data, [78, 150, 151, 52]);
+const noori = makeSupplierData(data, [78, 150, 151, 22]);
 
 const sunin = makeSupplierData(
   data,
