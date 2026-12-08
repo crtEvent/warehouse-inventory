@@ -871,7 +871,7 @@ const data = [
     supplier: "지엔",
     order_rule: "적어서 발주",
     location: "",
-    order_cell: "#orderSheetGnfs1 tr:nth-child() th:nth-child()",
+    order_cell: "#orderSheetGnfs3 tr:nth-child(2) th:nth-child(6)",
   },
   {
     id: 114,
